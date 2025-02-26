@@ -137,3 +137,4 @@
     - https://aws.amazon.com/ko/compare/the-difference-between-rabbitmq-and-kafka/
     - https://ggop-n.tistory.com/92
     - https://velog.io/@gjwjdghk123/RabbitMQ%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90vs-Kafka
+    - https://dev-gallery.tistory.com/32
