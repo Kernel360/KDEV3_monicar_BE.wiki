@@ -132,9 +132,3 @@
 > - 프로듀서가 메시지를 보내고, 리더와 ISR팔로워들이 메시지를 모두 전달받았는지를 확인한다. 
 > 리더는 모든 ISR들이 메시지를 복제했음을 확인한 뒤, 프로듀서에게 메시지의 전달이 잘 이루어졌다고 알린다. 이 옵션을 적용하> 면, 메시지의 전달에 있어, 상대적으로 매우 긴 시간이 필요하지만, 다른 옵션들에 비해 월등한 안정성을 제공한다.
 > 
-
-- 참조 블로그
-    - https://aws.amazon.com/ko/compare/the-difference-between-rabbitmq-and-kafka/
-    - https://ggop-n.tistory.com/92
-    - https://velog.io/@gjwjdghk123/RabbitMQ%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90vs-Kafka
-    - https://dev-gallery.tistory.com/32
